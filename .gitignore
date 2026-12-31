@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Secrets / local config
+.env
+.streamlit/secrets.toml
+
+# Confidential business data - never commit
+data/*
+!data/.gitkeep
+*.xlsx
+*.xls
+*.csv
+output/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
